@@ -12,6 +12,7 @@ const examPapersSchema = new mongoose.Schema({
         options: [{ type: String, required: true }],
         correctAnswer: { type: String, required: true },
         comment: { type: String, required: true },
+        questionImage:{ type: String, required: true }
 
     }], 
   
